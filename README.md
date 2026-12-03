@@ -2,6 +2,11 @@
 
 # Remedy Finder
 
+<!-- visual:start -->
+<p align="center">
+  <img src="assets/readme/card.svg" alt="remedy-finder — An offline homeopathic repertory workbench — 178 remedies, 634 symptoms, 30,412 graded links from Repertorium Publicum (2008). Single-file HTML, PWA, no account, no tracking." width="100%">
+</p>
+<!-- visual:end -->
 
 ![Screenshot](docs/shot.png)
 **An offline homeopathic repertory workbench — not another symptom search box.**
